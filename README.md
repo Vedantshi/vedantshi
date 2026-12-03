@@ -128,4 +128,6 @@ Segmented **2,000 customers** into 5 behavioral clusters by income and spending 
 
 ## Let's Connect
 
-Open to full-time **Data Analyst** roles starting May 2026. Best reached via [LinkedIn](https://linkedin.com/in/vedantshinde25) or [email](mailto:shindev124@gmail.com).
+Open to full-time **Data Analyst** roles starting May 2026. Best reached via [email](mailto:shindev124@gmail.com).
+
+<!-- [LinkedIn](https://linkedin.com/in/vedantshinde25) or --> 
