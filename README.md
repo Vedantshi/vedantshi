@@ -11,7 +11,7 @@
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-vedantshinde25-1E3A8A?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vedantshinde25)
 [![Email](https://img.shields.io/badge/Email-shindev124@gmail.com-1E3A8A?style=flat&logo=gmail&logoColor=white)](mailto:shindev124@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-vedantshinde.vercel.app-1E3A8A?style=flat&logo=vercel&logoColor=white)](https://vedantshinde.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Vedantshi-1E3A8A?style=flat&logo=github&logoColor=white)](https://github.com/Vedantshi)</div> This is a single-line comment -->
+[![GitHub](https://img.shields.io/badge/GitHub-Vedantshi-1E3A8A?style=flat&logo=github&logoColor=white)](https://github.com/Vedantshi)</div> This is a single-line comment
 
 
 ---
@@ -56,7 +56,7 @@ I build data pipelines, dashboards, and forecasting models — with a focus on o
 `Python` · `SQL` · `Power BI` · `Forecasting` · `Inventory Analytics`
 
 ---
-
+ -->
 ## Tools & Skills
 
 | Category | Stack |
