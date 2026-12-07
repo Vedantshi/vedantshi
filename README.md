@@ -54,9 +54,9 @@ I build data pipelines, dashboards, and forecasting models — with a focus on o
 - Forecasted peak-period demand to reduce stockouts **15%**, building a Python model using moving averages, exponential smoothing, and enrollment-driven calendar variables, validated against 3 prior years of data
 
 `Python` · `SQL` · `Power BI` · `Forecasting` · `Inventory Analytics`
-
+-->
 ---
- -->
+
 ## Tools & Skills
 
 | Category | Stack |
